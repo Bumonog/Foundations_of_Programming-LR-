@@ -1,0 +1,33 @@
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
+
+# Логи и кэш
+*.log
+.cache/
+
+# Резервные копии
+*~
+*.bak
+
+# Личные конфигурационные файлы
+.env
+*.env
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# Виртуальные окружения Python
+venv/
+env/
+.venv/
+.env/
+
+# Артефакты сборки
+build/
+dist/
+*.egg-info/
