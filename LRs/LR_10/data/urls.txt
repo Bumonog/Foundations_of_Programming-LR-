@@ -1,0 +1,22 @@
+https://www.google.com/search?q=python
+http://example.com
+https://sub.domain.org/page?param=value
+ftp://files.server.net/archive.zip
+https://my-site.com:8080/path
+http://localhost/test
+https://192.168.1.1/admin
+https://SOME-DOMAIN.COM/page (разный регистр)
+https://site.ru/path/to/page
+https://another-site.info?query=test
+https://test.co.uk/page#section
+https://domain.com:443/secure
+https://user@domain.com/mail (аутентификация игнорируется)
+https://xn--p1ai/page (Punycode)
+https://very.long.subdomain.name.example.com/test
+https://domain-with-hyphens.com/page
+http://10.0.0.1:3000/api
+https://blog.site.com/post/123?utm_source=social
+https://shop.com/category/product?id=123&ref=home
+https://api.service.com:8000/v1/data
+https://dev.local:5000/dashboard
+https://test-domain.net/page?sort=asc&filter=all#results
